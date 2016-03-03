@@ -17,6 +17,7 @@
 
 따라서 페이지의 사진(edge)을 요청하면 사진들의 id들, 즉 node의 id들이 리턴되고, 그 id로 해당 node에 접근해서 여러 field에 접근할 수 있는 것입니다.
 
+###예제
 아래의 url에 뒤에 요청하려는 요소와 파라미터로 acesstoken을 함께 보내면 됩니다.
 
 >https:<span><span>//graph.facebook.com/{node-id}/{edge-name}?fields={field},{field}
