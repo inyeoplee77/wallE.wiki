@@ -37,7 +37,7 @@
 페이지에 올라온 포스트를 받아오기 위해서는 먼저 다음 요청을 합니다. (posts는 해당 페이지가 직접 게시한 포스트만 리턴합니다.)
 https:<span><span>//graph.facebook.com/{대나무숲 페이지 id}/posts
 응답은 json형태로 돌아오는데, key는 data,paging가 있습니다. data는 post들에 대한 정보가 있고, paging은 포스트가 많아 다음 포스트를 더 받아와야 하는 경우를 위해 있는 것입니다. paging안에 다시 previous와 next가 있습니다. 구조로 보자면 다음과 같습니다.
-'''
+<pre>
 +--data
 |    +--post
 |    |   +--message
@@ -48,4 +48,4 @@ https:<span><span>//graph.facebook.com/{대나무숲 페이지 id}/posts
 +--paging
 |    +--previous
 |    +--next
-'''
+</pre>
