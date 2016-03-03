@@ -2,7 +2,21 @@
 여러 대학교의 페이스북 대나무숲페이지에서 텍스트 데이터를 받아옵니다. 밑에서 우리가 페이스북 [graph api](https://developers.facebook.com/docs/graph-api)를 어떻게 이용했는지 설명합니다.
 
 우리에게 필요한 정보를 나열하면 다음과 같습니다.
--페이지에 올라온 포스트
--해당 포스트를 좋아요 한 사람
--해당 포스트에 코멘트를 남긴 사람    
--페이지를 좋아요 한 사람
+- 페이지에 올라온 포스트
+- 해당 포스트를 좋아요 한 사람
+- 해당 포스트에 코멘트를 남긴 사람    
+- 페이지를 좋아요 한 사람
+
+##graph api 기본
+다른 설정 필요없이 HTTP GET POST요청을 이용할 수 있습니다.
+
+요청할때 필요한 요소들은 field, edge, parameter가 있습니다.
+
+아래의 url에 뒤에 요청하려는 요소와 파라미터로 acesstoken을 함께 보내면 됩니다.
+https://graph.facebook.com
+
+https://graph.facebook.com/{edge}?{parameter_name}={parameter}&{parameter_name}={parameter}&fields={field},{field}
+예를 들어 내 포스트에 접근하고 싶다면 다음과 같이 요청을 보내면 됩니다. 
+https://graph.facebook.com/me/posts?access_token={미리 받은 엑세스 토큰}&
+
+##페이지에 올라온 포스트
