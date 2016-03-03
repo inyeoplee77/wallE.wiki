@@ -13,12 +13,12 @@
 요청할때 필요한 요소들은 field, edge, parameter가 있습니다.
 
 아래의 url에 뒤에 요청하려는 요소와 파라미터로 acesstoken을 함께 보내면 됩니다.
-https://graph.facebook.com
+\https://graph.facebook.com
 
-https://graph.facebook.com/{edge}?{parameter_name}={parameter}&fields={field},{field}
+\https://graph.facebook.com/{edge}?{parameter_name}={parameter}&fields={field},{field}
 
 
 예를 들어 내 포스트에 접근하고 싶다면 다음과 같이 요청을 보내면 됩니다. 
-https://graph.facebook.com/me?access_token={미리 받은 엑세스 토큰}&field=posts.limit(5)
+\https://graph.facebook.com/me?access_token={미리 받은 엑세스 토큰}&field=posts.limit(5)
 
 ##페이지에 올라온 포스트
