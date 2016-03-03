@@ -10,16 +10,25 @@
 ##graph api 기본
 다른 설정 필요없이 HTTP GET POST요청을 이용할 수 있습니다.
 
-요청할때 필요한 요소들은 field, edge, parameter가 있습니다.
+요청할때 필요한 요소들은 *node*, *field*, *edge* 가 있습니다. 그리고 엑세스 토큰등을 보낼 parameter들이 있습니다. 요소들의 이름을 보면 API이름이 graph인 이유를 알 수 있습니다.
+- node : 유저나 페이지, 사진 등 하나의 객체입니다.
+- edge : 노드와 노드간의 관계입니다. 예를 들면 페이지의 사진, 사진의 코멘트등 입니다.
+- field : 어떤 객체의 정보에 관한 것입니다. 어떤 유저의 생일이나 해당 포스트의 좋아요 갯수등이 있습니다.
+
+따라서 페이지의 사진(edge)을 요청하면 사진들의 id들, 즉 node의 id들이 리턴되고, 그 id로 해당 node에 접근해서 여러 field에 접근할 수 있는 것입니다.
 
 아래의 url에 뒤에 요청하려는 요소와 파라미터로 acesstoken을 함께 보내면 됩니다.
->https:<span><span>//graph.facebook.com
 
->https:<span><span>//graph.facebook.com/{edge}?{parameter_name}={parameter}&fields={field},{field}
+>https:<span><span>//graph.facebook.com/{node-id}/{edge-name}?fields={field},{field}
 
 
 예를 들어 내 포스트에 접근하고 싶다면 다음과 같이 요청을 보내면 됩니다. 
 
->https:<span><span>//graph.facebook.com/me?access_token={미리 받은 엑세스 토큰}&field=posts.limit(5)
+>https:<span><span>//graph.facebook.com/me?access_token={미리 받은 엑세스 토큰}&fields=posts.limit(5)
+
+이런식으로 멀티레벨 필드 접근도 가능합니다.
+>../me?fields=albums.limit(5){name, photos.limit(2)},posts.limit(5)
+
+위 요청은 앨범과 포스트를 요청하는데, 각 앨범의 이름과 사진 2장을 같이 요청합니다.
 
 ##페이지에 올라온 포스트
