@@ -28,6 +28,7 @@
 >https:<span><span>//graph.facebook.com/me?access_token={미리 받은 엑세스 토큰}&fields=posts.limit(5)
 
 >이런식으로 멀티레벨 필드 접근도 가능합니다.
+
 >../me?fields=albums.limit(5){name, photos.limit(2)},posts.limit(5)
 
 >위 요청은 앨범과 포스트를 요청하는데, 각 앨범의 이름과 사진 2장을 같이 요청합니다.
