@@ -46,7 +46,10 @@ https:<span><span>//graph.facebook.com/{대나무숲 페이지 id}/posts
 >>>id
 
 >>post
+
 >>post
+
 >paging
 >>previous
+
 >>next
