@@ -8,7 +8,7 @@
 - 페이지를 좋아요 한 사람
 
 ##graph api 기본
-엑세스토큰을 가지고 HTTP GET POST요청을 이용할 수 있습니다.
+엑세스토큰을 가지고 [HTTP GET POST](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods)요청을 이용할 수 있습니다.
 
 요청할때 필요한 요소들은 *node*, *field*, *edge* 가 있습니다. 그리고 엑세스 토큰등의 parameter들이 있습니다. 요소들의 이름을 보면 API이름이 graph인 이유를 알 수 있습니다.
 - node : 유저나 페이지, 사진 등 하나의 객체입니다.
@@ -39,7 +39,7 @@
 >https:<span><span>//graph.facebook.com/{대나무숲 페이지 id}/posts
 
 여기선 대나무숲 페이지가 node고 posts가 edge입니다.
-응답은 json형태로 돌아오는데, key는 data,paging가 있습니다. data는 post들에 대한 정보가 있고, paging은 포스트가 많아 다음 포스트를 더 받아와야 하는 경우를 위해 있는 것입니다. paging안에 다시 previous와 next가 있습니다. 구조로 보자면 다음과 같습니다.
+응답은 [JSON](http://www.json.org/)형태로 돌아오는데, key는 data,paging가 있습니다. data는 post들에 대한 정보가 있고, paging은 포스트가 많아 다음 포스트를 더 받아와야 하는 경우를 위해 있는 것입니다. paging안에 다시 previous와 next가 있습니다. 구조로 보자면 다음과 같습니다.
 <pre>
 +--data
 |    +--post
