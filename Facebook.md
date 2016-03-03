@@ -40,8 +40,11 @@ https:<span><span>//graph.facebook.com/{대나무숲 페이지 id}/posts
 >data
 >>post
 >>>message
+
 >>>created_time
+
 >>>id
+
 >>post
 >>post
 >paging
