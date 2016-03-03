@@ -52,3 +52,4 @@
 |    +--previous
 |    +--next
 </pre>
+우리는 여기서 paging을 통해 모든 포스트에 접근하여 각 포스트의 id와 message를 저장합니다. id는 뒤에 post node에 접근할때 쓰입니다.
