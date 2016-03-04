@@ -120,4 +120,14 @@
 
 >https:<span><span>//graph.facebook.com/{user-id}/likes/{page-id}
 
-에러가 리턴되고 다음과 같은 메세지가 실려옵니다. Unsupported get request
+에러가 리턴되고 다음과 같은 메세지가 실려옵니다.
+<pre>
+{
+  "error": {
+    "message": "Unsupported get request. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
+    "type": "GraphMethodException",
+    "code": 100,
+    "fbtrace_id": "EIrDBl1vKHr"
+  }
+}
+</pre>
