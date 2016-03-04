@@ -68,7 +68,7 @@
 |    +--next
 </pre>
 
-형태로 응답이 돌아옵니다. 여기서 id는 해당 포스트를 좋아요 한 사람들의 id입니다.
+위와 같은 응답이 돌아옵니다. 여기서 id는 해당 포스트를 좋아요 한 사람들의 id입니다.
 
 >https:<span><span>//graph.facebook.com/{post-id}/likes?summary=true
 
