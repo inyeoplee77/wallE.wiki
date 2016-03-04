@@ -56,6 +56,7 @@
 ##해당 포스트를 좋아요 한 사람
 위에서 알아낸 post-id를 이용하면 쉽게 구할 수 있습니다.
 >https:<span><span>//graph.facebook.com/{post-id}/likes
+
 위와 같이 요청을 하면
 <pre>
 +--data
@@ -66,10 +67,13 @@
 |    +--previous
 |    +--next
 </pre>
+
 형태로 응답이 돌아옵니다. 여기서 id는 해당 포스트를 좋아요 한 사람들의 id입니다.
 
 >https:<span><span>//graph.facebook.com/{post-id}/likes?summary=true
+
 위와같이 summary=true flag를 같이 보내면 summary가 같이 리턴됩니다. summary안에 total_count필드가 있는데 이는 해당 포스트가 받은 좋아요의 갯수입니다.
+
 <pre>
 +--data
 |    +--id
