@@ -7,7 +7,7 @@
 - 해당 포스트에 코멘트를 남긴 사람    
 - 페이지를 좋아요 한 사람
 
-##graph api 기본
+##Graph API 기본
 엑세스토큰을 가지고 [HTTP GET POST](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods)요청을 이용할 수 있습니다.
 
 요청할때 필요한 요소들은 *node*, *field*, *edge* 가 있습니다. 그리고 엑세스 토큰등의 parameter들이 있습니다. 요소들의 이름을 보면 API이름이 graph인 이유를 알 수 있습니다.
