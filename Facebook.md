@@ -114,3 +114,8 @@
 |    +--total_count
 |    +--can_comment
 </pre>
+##페이지를 좋아요 한 사람
+
+아래와 같이 요청하면 되지만 유저의 허락을 받지 않으면 알 수 없는 정보인듯합니다. 그래서 우리는 사용할 수 없습니다.
+
+>https:<span><span>//graph.facebook.com/{user-id}/likes/{page-id}
