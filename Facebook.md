@@ -87,3 +87,30 @@
 |    +--can_like
 |    +--has_liked
 </pre>
+
+##해당 포스트에 코멘트를 남긴 사람
+>https:<span><span>//graph.facebook.com/{post-id}/comments?summary=true
+
+<pre>
++--data
+|    +--array
+|        +--from
+|        |   +--name
+|        |   +--id
+|        +--message
+|        +--created_time
+|        +--id
+|
+|        +--from
+|        +--message
+|        +--created_time
+|        +--id
+|    
++--paging
+|    +--previous
+|    +--next
++--summary
+|    +--order
+|    +--total_count
+|    +--can_comment
+</pre>
