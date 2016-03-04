@@ -38,7 +38,7 @@
 
 >https:<span><span>//graph.facebook.com/{대나무숲 페이지 id}/posts
 
-여기선 대나무숲 페이지가 node고 posts가 edge입니다.
+위의 예에서는 대나무숲 페이지가 node고 posts가 edge입니다.
 응답은 [JSON](http://www.json.org/)형태로 돌아오는데, 가장 상위에 data,paging가 있습니다. data아래에는 post들에 대한 정보가 있고, paging은 포스트가 많아 다음 포스트를 더 받아와야 하는 경우를 위함입니다. paging아래에는 다시 previous와 next가 있습니다. 구조로 보자면 다음과 같습니다. previous와 next는 [URL](https://en.wikipedia.org/wiki/Uniform_Resource_Locator)이기 때문에 따로 수정할 필요 없이 해당 URL 그대로 HTTP GET 요청을 보내면 똑같은 형태의 JSON이 응답으로 돌아옵니다. 
 <pre>
 +--data
