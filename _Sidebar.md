@@ -1,19 +1,19 @@
 #[HOME](https://github.com/inyeoplee77/wallE/wiki)
 
-##SCRAPING
+###SCRAPING
 
 * Facebook
 
 * BeautifulSoup
 
-##Text
+###Text
 
 * Konlpy
 
-##Document Classification
+###Document Classification
 
 * K-means Clustering
 
 * LDA
 
-##Result
+###Result
