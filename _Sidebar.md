@@ -3,7 +3,6 @@
 ###SCRAPING
 
 * Facebook
-
 * BeautifulSoup
 
 ###Text
@@ -13,7 +12,6 @@
 ###Document Classification
 
 * K-means Clustering
-
 * LDA
 
 ###Result
