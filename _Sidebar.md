@@ -1,9 +1,9 @@
 #[HOME](https://github.com/inyeoplee77/wallE/wiki)
 
-###SCRAPING
+###[SCRAPING](scraping)
 
 * [Facebook](facebook)
-* BeautifulSoup
+* BeautifulSoup(beautifulsoup)
 
 ###Text
 
