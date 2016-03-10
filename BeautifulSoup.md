@@ -18,8 +18,13 @@ BeautifulSoup는 태그를 아이디,클래스,어트리뷰트 값 기준으로 
 
 이 라이브러리를 이용하여
 http://djhpoem.co.kr
+
 http://essay.or.kr
+
 http://www.essayistclub.or.kr
+
 http://www.qtessay.or.kr
+
 http://www.supil.or.kr
+
 의 사이트에서 데이터를 모았습니다.
