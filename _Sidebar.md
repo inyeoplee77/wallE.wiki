@@ -9,7 +9,7 @@
 
 * Konlpy
 
-###[Document Classification](documentclassification)
+###[Document Classification](document-classification)
 
 * [K-means Clustering](kmeans)
 * [LDA](lda)
