@@ -53,6 +53,7 @@
 |    +--next
 </pre>
 우리는 여기서 paging을 통해 모든 포스트에 접근하여 각 포스트의 id와 message를 저장합니다. id는 뒤에 post node에 접근할때 쓰입니다.
+[실제 코드](https://github.com/inyeoplee77/wallE/blob/master/src/facebook/getbamboo.py#L47-L57)
 ##해당 포스트를 좋아요 한 사람
 위에서 알아낸 post-id를 이용하면 쉽게 구할 수 있습니다.
 >https:<span><span>//graph.facebook.com/{post-id}/likes
