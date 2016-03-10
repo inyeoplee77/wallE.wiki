@@ -5,6 +5,6 @@
 
 웹 스크랩 라이브러리인 [BeautifulSoup](http://www.crummy.com/software/BeautifulSoup/bs4/doc/)를 활용하여 데이터 추출을 효율적으로 할 수 있습니다. 스크랩을 한 사이트는 
 
-##[FACEBOOK API](facebook)
+* ##[FACEBOOK API](facebook)
 
-##[BeautifulSoup으로 Scrap](beautifulSoup)
+* ##[BeautifulSoup으로 Scrap](beautifulSoup)
