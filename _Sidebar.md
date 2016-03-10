@@ -17,4 +17,4 @@
 ###Result
 
 
-###[APOLOGY](https://github.com/inyeoplee77/wallE/wiki/APOLOGY)
+###[APOLOGY](APOLOGY)
