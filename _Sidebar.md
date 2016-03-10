@@ -9,12 +9,12 @@
 
 * Konlpy
 
-###Document Classification
+###[Document Classification](documentclassification)
 
-* K-means Clustering
-* LDA
+* [K-means Clustering](kmeans)
+* [LDA](lda)
 
-###Result
+###[Result](result)
 
 
 ###[APOLOGY](APOLOGY)
