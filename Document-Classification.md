@@ -2,6 +2,6 @@
 
 우리는 다음 두가지 알고리즘을 활용해보려 합니다.
 
-* [K-Means Clustering](kmeans)
+* [K-Means Clustering](K-Means-Clustring)
 
-* [Latent Dirichlet Allocation](lda)
+* [Latent Dirichlet Allocation](Latent-Dirichlet-Allocation)
