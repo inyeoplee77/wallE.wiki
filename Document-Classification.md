@@ -2,6 +2,6 @@
 
 우리는 다음 두가지 알고리즘을 활용해보려 합니다.
 
-* [K-Means Clustering](https://github.com/inyeoplee77/wallE/wiki/K-Means-Clustering)
+* [K-Means Clustering](K-Means Clustering)
 
 * [Latent Dirichlet Allocation](Latent-Dirichlet-Allocation)
