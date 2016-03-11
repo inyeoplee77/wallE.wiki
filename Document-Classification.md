@@ -5,3 +5,5 @@
 * [K-Means Clustering](K-Means Clustering)
 
 * [Latent Dirichlet Allocation](Latent-Dirichlet-Allocation)
+
+우리는 [scikit-learn](http://scikit-learn.org/stable/)이라는 라이브러리를 이용해 위 알고리즘들을 쉽게 활용할 수 있었습니다. scikit-learn은 [파이썬](https://www.python.org/) [기계학습](https://en.wikipedia.org/wiki/Machine_learning) 라이브러리중 가장 유명합니다. 
