@@ -3,7 +3,7 @@
 ###[SCRAPING](scraping)
 
 * [Facebook](facebook)
-* [BeautifulSoup](beautifulsoup)
+* [Web Pages](beautifulsoup)
 
 ###Text
 
