@@ -11,7 +11,7 @@
 
 ###[Document Classification](document-classification)
 
-* [K-means Clustering](kmeans)
+* [K-means Clustering](K-Means-Clustering)
 * [LDA](lda)
 
 ###[Result](result)
