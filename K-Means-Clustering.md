@@ -1,1 +1,6 @@
-ads
+#K-Means Clustering
+
+
+#적용
+
+#
