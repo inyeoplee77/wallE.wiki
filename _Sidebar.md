@@ -12,7 +12,7 @@
 ###[Document Classification](document-classification)
 
 * [K-means Clustering](K-Means-Clustering)
-* [LDA](lda)
+* [LDA](Latent-Dirichlet-Allocation)
 
 ###[Result](result)
 
